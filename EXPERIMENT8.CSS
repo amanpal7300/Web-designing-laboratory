@@ -1,0 +1,65 @@
+/* Body Styling */
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 2px 19px;
+    background: white;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 18px;
+    flex-wrap: wrap;
+    border: 2px solid black;
+    PADDING: 8PX 10PX;
+    MIN-HEIGHT: 266PX;
+    BOX-SIZING: BORDER-BOX
+}
+
+/STUDENT CARD/
+.CARD {
+    BACKGROUND: #FFF;
+    BORDER-RADIUS: 12PX;
+    BOX-SHADOW: 0 4PX 8PX RGBA(0,0,0,0.12);
+    WIDTH: 280PX;
+    HEIGHT: 205PX;
+    TEXT-ALIGN: CENTER;
+    PADDING: 10PX;
+    BOX SIZING: BORDER-BOX;
+}
+
+/*STUDENT AVATAR */
+.AVATAR{
+   WIDTH: 80PX;
+   HIGHT: 80PX;
+   BACKGROUND: #087CF0;
+   COLOR: #FFF;
+   BORDER-RADIUS: 50%;
+    DISPLAY: FLEX;
+    JUSTIFY-CONTENT: CENTER;
+    ALIGN-ITEMS: CENTER;
+    FONT-SIZE: 20PX;
+    FONT-WEIGHT: BOLD;
+    MARGIN: 0 AUTO 10PX;
+}
+
+/*STUDENT Name */
+.name{
+    FONT-SIZE: 17PX;
+    FONT-WEIGHT: BOLD;
+    MARGIN: 8PX 0;
+}
+/* STUDENT DETAILS */
+.DETAILS { FRONT SIZE: 14PX
+           COLOR: #555;
+           MARGIN: 5PX 0;
+        } 
+
