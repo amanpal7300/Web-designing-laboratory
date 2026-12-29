@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Layout Example</title>
+  <style>
+    /* Main Body */
+    body {
+      margin: 20px 2%;
+      border: 2px solid black;
+      padding: 4px 8px 42px;
+      min-height: 160px;
+      font-family: "Times New Roman", serif;
+    }
+
+    /* Block Example - Header */
+    header {
+      display: block;
+      background: lightgray;
+      padding: 16px 10px;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Inline Example */
+    header span {
+      display: inline;
+      color: red;
+    }
+
+    /* Inline-block Navigation */
+    .inline-block-menu ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 10px 0;
+    }
+
+    .inline-block-menu li {
+      display: inline-block;
+      margin-right: 10px;
+    }
+
+    .inline-block-menu a {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 5px;
+      background: lightblue;
+      color: purple;
+    }
+
+    /* Float Navigation */
+    .float-menu ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      overflow: hidden; /* Error Fix: Float ki wajah se parent height 0 hone se rokta hai */
+    }
+
+    .float-menu li {
+      float: left;
+      margin-right: 10px;
+    }
+
+    .float-menu a {
+      display: block;
+      text-decoration: none;
+      padding: 10px 5px;
+      background: lightgreen;
+      color: purple;
+    }
+
+    /* Clear Example */
+    .clear {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Block & Inline Example -->
+  <header>
+    <h1>Welcome to <span>My Website</span></h1>
+  </header>
+
+  <!-- Inline-block Navigation -->
+  <nav class="inline-block-menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Float Navigation -->
+  <nav class="float-menu">
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Profile</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="#">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- Clear Example -->
+  <div class="clear"></div>
+
+</body>
+</html>
